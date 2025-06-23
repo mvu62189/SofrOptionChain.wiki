@@ -142,7 +142,7 @@ The typical workflow and application areas include:
 
 ## **6\. Roadmap Past, Ongoing and Future**
 
-The SofrOptionChain project is positioned for evolution, with several key initiatives planned:
+Key initiatives planned:
 
 ### **Operational & Data Foundation**
 
