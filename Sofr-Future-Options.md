@@ -169,7 +169,3 @@ Key initiatives planned:
 * **User Configuration Interface:** Developing a user-friendly interface for analysts to easily configure calibration settings, parameter bounds, and data filtering thresholds without direct code modification.
 
 This roadmap aims to evolve SofrOptionChain into an automated analytical platform for SOFR derivatives, supporting pricing, risk management, and market insights.
-
-Below is an initial preview of the workspace
-
-![image](https://github.com/user-attachments/assets/701684bb-a074-4d9f-b561-117f365b3c43)
